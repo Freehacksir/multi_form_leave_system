@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+</head>
+<body>
+<h2>Admin Dashboard - Approve/Reject</h2>
+
+<h3>Form 1 - Casual Leave</h3>
+<table border="1">
+<tr>
+<th>ID</th><th>Name</th><th>Status</th><th>Action</th><th>Delete</th>
+</tr>
+{% for row in form1 %}
+<tr>
+<td>{{ row[0] }}</td><td>{{ row[1] }}</td><td>{{ row[8] }}</td>
+<td>
+<a href="/update_status/form1/{{ row[0] }}/Approved">Approve</a> |
+<a href="/update_status/form1/{{ row[0] }}/Rejected">Reject</a>
+</td>
+<td><a href="/delete/form1/{{ row[0] }}">Delete</a></td>
+</tr>
+{% endfor %}
+</table>
+
+<h3>Form 2 - Form No. 13</h3>
+<table border="1">
+<tr><th>ID</th><th>Name</th><th>Status</th><th>Action</th><th>Delete</th></tr>
+{% for row in form2 %}
+<tr>
+<td>{{ row[0] }}</td><td>{{ row[1] }}</td><td>{{ row[20] }}</td>
+<td>
+<a href="/update_status/form2/{{ row[0] }}/Approved">Approve</a> |
+<a href="/update_status/form2/{{ row[0] }}/Rejected">Reject</a>
+</td>
+<td><a href="/delete/form2/{{ row[0] }}">Delete</a></td>
+</tr>
+{% endfor %}
+</table>
+
+<h3>Form 3 - Compensation Off</h3>
+<table border="1">
+<tr><th>ID</th><th>Name</th><th>Status</th><th>Action</th><th>Delete</th></tr>
+{% for row in form3 %}
+<tr>
+<td>{{ row[0] }}</td><td>{{ row[1] }}</td><td>{{ row[10] }}</td>
+<td>
+<a href="/update_status/form3/{{ row[0] }}/Approved">Approve</a> |
+<a href="/update_status/form3/{{ row[0] }}/Rejected">Reject</a>
+</td>
+<td><a href="/delete/form3/{{ row[0] }}">Delete</a></td>
+</tr>
+{% endfor %}
+</table>
+
+<a href="/">Back to Home</a>
+</body>
+</html>
